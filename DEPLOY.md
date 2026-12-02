@@ -77,7 +77,7 @@ Save. Render redeploys automatically.
 
 - `https://healthcare-navigator-api.onrender.com/health/live` → `{"status":"alive"}`
 - `https://healthcare-navigator-api.onrender.com/docs` → API docs
-- `https://<project>.vercel.app` → green "Online · N documents", ask a question, check citations
+- `https://healthcare-navigator-henna.vercel.app/` → green "Online · N documents", ask a question, check citations
 - After 15+ min idle, reload: the header shows "Waking up the server…" for up to ~1 min.
 
 ## Continuous deployment
