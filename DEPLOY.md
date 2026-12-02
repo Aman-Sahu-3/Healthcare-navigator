@@ -35,7 +35,7 @@ GitHub repo → **Releases** → **Draft a new release** → tag `index-v1` → 
 `data/export/index.tar.gz` → **Publish**. Copy the asset link; it looks like:
 
 ```
-https://github.com/<you>/healthcare-navigator/releases/download/index-v1/index.tar.gz
+https://github.com/Aman-Sahu-3/Healthcare-navigator/releases/download/index-v1/index.tar.gz
 ```
 
 The repository must be **public** for the API to download it without credentials.
@@ -62,14 +62,14 @@ The repository must be **public** for the API to download it without credentials
 1. https://vercel.com → sign in with GitHub → **Add New → Project** → import the repo.
 2. **Root Directory:** `frontend` (framework is detected as Vite).
 3. **Environment Variable:** `VITE_API_URL` = `https://healthcare-navigator-api.onrender.com/`
-4. **Deploy** → you get `https://<project>.vercel.app`.
+4. **Deploy** → you get `https://healthcare-navigator-henna.vercel.app`.
 
 ## 5. Connect them (CORS)
 
 Render → your service → **Environment**:
 
-- `CORS_ORIGINS` = `https://<project>.vercel.app`
-- `CORS_ORIGIN_REGEX` = `https://<project>-.*\.vercel\.app` (allows Vercel preview URLs)
+- `CORS_ORIGINS` = `https://healthcare-navigator-henna.vercel.app`
+- `CORS_ORIGIN_REGEX` = `https://healthcare-navigator-henna-.*\.vercel\.app` (allows Vercel preview URLs)
 
 Save. Render redeploys automatically.
 
