@@ -55,13 +55,13 @@ The repository must be **public** for the API to download it without credentials
 | `CORS_ORIGIN_REGEX` | leave empty for now |
 
 4. **Apply**. The first build takes ~5–10 min. Then open
-   `https://<service>.onrender.com/health` → expect `"status":"ok"` and your document count.
+   `https://healthcare-navigator-api.onrender.com/` → expect `"status":"ok"` and your document count.
 
 ## 4. Deploy the website on Vercel
 
 1. https://vercel.com → sign in with GitHub → **Add New → Project** → import the repo.
 2. **Root Directory:** `frontend` (framework is detected as Vite).
-3. **Environment Variable:** `VITE_API_URL` = `https://<service>.onrender.com`
+3. **Environment Variable:** `VITE_API_URL` = `https://healthcare-navigator-api.onrender.com/`
 4. **Deploy** → you get `https://<project>.vercel.app`.
 
 ## 5. Connect them (CORS)
@@ -75,8 +75,8 @@ Save. Render redeploys automatically.
 
 ## 6. Verify
 
-- `https://<service>.onrender.com/health/live` → `{"status":"alive"}`
-- `https://<service>.onrender.com/docs` → API docs
+- `https://healthcare-navigator-api.onrender.com/health/live` → `{"status":"alive"}`
+- `https://healthcare-navigator-api.onrender.com/docs` → API docs
 - `https://<project>.vercel.app` → green "Online · N documents", ask a question, check citations
 - After 15+ min idle, reload: the header shows "Waking up the server…" for up to ~1 min.
 
